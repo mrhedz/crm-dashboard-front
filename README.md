@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CRM Dashboard Full Stack
 
-## Getting Started
+Dashboard administrativo tipo CRM enfocado en la gestión de clientes, métricas y seguimiento comercial en tiempo real. Aplicación full stack con frontend moderno desarrollado en Next.js y conectado a una API REST real desplegada en la nube con persistencia en base de datos.
 
-First, run the development server:
+Demo en producción (frontend): https://crm-dashboard-front.vercel.app/login
+Backend API: https://crm-api-backend-production.up.railway.app
+Video demo: https://www.loom.com/share/dedeb43e54e04083ae30f029a23dc993
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Este sistema incluye autenticación segura con JWT, un dashboard con métricas dinámicas, visualización de clientes, gráficas, filtros avanzados y operaciones CRUD completas. La interfaz está diseñada bajo un enfoque SaaS moderno, con estados visuales claros, feedback inmediato mediante toasts y una experiencia de usuario fluida.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Funcionalidades principales
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* Autenticación segura con JWT
+* Dashboard con métricas dinámicas en tiempo real
+* Visualización de clientes y actividad comercial
+* Gráficas de distribución y crecimiento
+* Listado de clientes con búsqueda y filtros
+* Creación, edición y eliminación de clientes (CRUD)
+* Feedback visual con toasts y estados de carga
+* Persistencia real en base de datos
+* Interfaz moderna tipo SaaS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Filtros avanzados (Backend)
 
-## Learn More
+La API permite realizar filtros dinámicos directamente desde el backend utilizando parámetros de consulta:
 
-To learn more about Next.js, take a look at the following resources:
+GET /api/clients
+GET /api/clients?search=empresa
+GET /api/clients?status=Nuevo
+GET /api/clients?search=empresa&status=Nuevo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Stack tecnológico
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Frontend:
 
-## Deploy on Vercel
+* Next.js
+* TypeScript
+* Tailwind CSS
+* shadcn/ui
+* Recharts
+* Sonner
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Backend:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Node.js
+* Express
+* PostgreSQL
+* JWT Authentication
+
+Infraestructura:
+
+* Vercel (frontend)
+* Railway (backend y base de datos)
+
+## Ejecución local
+
+1. Clonar el repositorio
+2. Instalar dependencias:
+   npm install
+3. Ejecutar el proyecto:
+   npm run dev
+
+## Variables de entorno
+
+NEXT_PUBLIC_API_URL=http://localhost:3000
+
+## Sobre el proyecto
+
+Este proyecto fue desarrollado como una solución SaaS moderna para la gestión de clientes, demostrando integración full stack, arquitectura limpia, consumo de APIs reales y despliegue en la nube.
+
+## Autor
+
+Martín Hernández
+Backend Developer | API Integrations | Microservices
