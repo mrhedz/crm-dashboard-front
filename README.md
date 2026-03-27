@@ -2,9 +2,11 @@
 
 Dashboard administrativo tipo CRM enfocado en la gestión de clientes, métricas y seguimiento comercial en tiempo real. Aplicación full stack con frontend moderno desarrollado en Next.js y conectado a una API REST real desplegada en la nube con persistencia en base de datos.
 
-Demo en producción (frontend): https://crm-dashboard-front.vercel.app/login
-Backend API: https://crm-api-backend-production.up.railway.app
-Video demo: https://www.loom.com/share/dedeb43e54e04083ae30f029a23dc993
+*Demo en producción (frontend): https://crm-dashboard-front.vercel.app/login
+
+*Backend API: https://crm-api-backend-production.up.railway.app
+
+*Video demo: https://www.loom.com/share/dedeb43e54e04083ae30f029a23dc993
 
 Este sistema incluye autenticación segura con JWT, un dashboard con métricas dinámicas, visualización de clientes, gráficas, filtros avanzados y operaciones CRUD completas. La interfaz está diseñada bajo un enfoque SaaS moderno, con estados visuales claros, feedback inmediato mediante toasts y una experiencia de usuario fluida.
 
