@@ -27,10 +27,10 @@ Este sistema incluye autenticación segura con JWT, un dashboard con métricas d
 
 La API permite realizar filtros dinámicos directamente desde el backend utilizando parámetros de consulta:
 
-GET /api/clients
-GET /api/clients?search=empresa
-GET /api/clients?status=Nuevo
-GET /api/clients?search=empresa&status=Nuevo
+* GET /api/clients
+* GET /api/clients?search=empresa
+* GET /api/clients?status=Nuevo
+* GET /api/clients?search=empresa&status=Nuevo
 
 ## Stack tecnológico
 
