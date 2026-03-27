@@ -74,4 +74,5 @@ Este proyecto fue desarrollado como una solución SaaS moderna para la gestión 
 ## Autor
 
 Martín Hernández
-Backend Developer | API Integrations | Microservices
+
+Full-Stack Developer | API Integrations | Microservices
